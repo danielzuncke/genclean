@@ -42,3 +42,7 @@ When an item is implemented, move the bullet to [Features](features).
 - each feature should be activatable by a flag
 - give each feature it's shorthand by which it can be identified -> named in the option, referenced by autoclean and where autoclean is available etc.
 - maybe: keep a list of known static linters or similar tools and list them in `--help` or smth?
+
+### ssh config
+
+- find cert's that are not used anymore (never autoremove, but list them)
